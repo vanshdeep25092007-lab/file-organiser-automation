@@ -1,0 +1,28 @@
+2026-12-23 17:13:51  START  organising practice/messy_folder
+2026-12-23 17:13:51  MOVED  app.js -> Code
+2026-12-23 17:13:51  MOVED  banner.gif -> Images
+2026-12-23 17:13:51  MOVED  budget.CSV -> Documents
+2026-12-23 17:13:51  MOVED  data.json -> Code
+2026-12-23 17:13:51  MOVED  diagram.xyz -> Other
+2026-12-23 17:13:51  MOVED  empty_file.txt -> Documents
+2026-12-23 17:13:51  MOVED  holiday_photo.jpg -> Images
+2026-12-23 17:13:51  MOVED  icon.svg -> Images
+2026-12-23 17:13:51  MOVED  IMG_20261103_101522.jpg -> Images
+2026-12-23 17:13:51  MOVED  index.html -> Code
+2026-12-23 17:13:51  MOVED  letter.docx -> Documents
+2026-12-23 17:13:51  MOVED  LICENSE -> Other
+2026-12-23 17:13:51  MOVED  LOGO.PNG -> Images/LOGO (2).PNG
+2026-12-23 17:13:51  MOVED  meeting.notes.2026.txt -> Documents
+2026-12-23 17:13:51  MOVED  notes.txt -> Documents/notes (2).txt
+2026-12-23 17:13:51  MOVED  old_projects.zip -> Archives
+2026-12-23 17:13:51  MOVED  readme.md -> Documents
+2026-12-23 17:13:51  MOVED  README_FIRST.txt -> Documents
+2026-12-23 17:13:51  MOVED  report_final (1).pdf -> Documents
+2026-12-23 17:13:51  MOVED  report_final.pdf -> Documents
+2026-12-23 17:13:51  MOVED  scan_0042.bmp -> Images
+2026-12-23 17:13:51  MOVED  Screenshot 2026-11-03 at 10.15.22.png -> Images
+2026-12-23 17:13:51  MOVED  script.py -> Code
+2026-12-23 17:13:51  MOVED  styles.css -> Code
+2026-12-23 17:13:51  MOVED  VID_20261102_183001.mp4 -> Videos
+2026-12-23 17:13:51  MOVED  voice_memo.wav -> Audio
+2026-12-23 17:13:51  END    26 moved, 0 errors
